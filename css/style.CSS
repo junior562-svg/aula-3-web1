@@ -1,0 +1,17 @@
+h1{
+  text-shadow: 5px 5px 5px rgb(0, 45, 247);  
+}
+
+p {
+    font-style: italic;
+    letter-spacing: 5px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#p1, #p3 {
+    font-weight: bold;
+}
+
+.ppp {
+    color: rgb(231, 12, 12);
+}
